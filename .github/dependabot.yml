@@ -4,7 +4,5 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
-      day: "sunday"
-      time: "07:00"
+      interval: "monthly"
       timezone: "Europe/Rome"
